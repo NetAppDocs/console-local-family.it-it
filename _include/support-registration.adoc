@@ -1,0 +1,18 @@
+= Panoramica sulla registrazione al supporto
+:allow-uri-read: 
+
+
+La registrazione al supporto è necessaria per ricevere supporto tecnico specifico per la distribuzione locale della NetApp Console e le sue soluzioni di storage e i servizi dati.
+
+
+
+[[support-registration-overview]]
+== Panoramica sulla registrazione al supporto
+
+Esistono due modalità di registrazione per attivare il diritto al supporto:
+
+* Registrare il numero di serie del tuo account NetApp Console (il tuo numero di serie di 20 cifre 960xxxxxxxxx che si trova nella pagina Support Resources nella Console).
++
+Questo codice funge da ID di abbonamento unico per il supporto per qualsiasi servizio all'interno della Console. Ogni account della Console deve essere registrato.
+
+

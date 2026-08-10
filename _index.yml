@@ -1,0 +1,40 @@
+---
+product-family:
+  title: NetApp Console distribuzione locale
+  lead: NetApp Console la distribuzione locale offre ai team una gestione intelligente
+    della flotta in ambienti on-premises da un'unica piattaforma di controllo sicura.
+    Consulta la documentazione per funzionalità o usa la ricerca per trovare i contenuti.
+  summary: NetApp Console deployment locale offre ai team una gestione intelligente
+    della flotta in ambienti on-premises da un'unica piattaforma di controllo sicura.
+  sidebarlinks:
+  - title: Tutti
+    tags: all
+    class: active
+  - title: API
+    tags: api
+  - title: Distribuzione locale della NetApp Console
+    tags: console-local
+  - title: Protezione
+    tags: data services
+  tiles:
+  - title: NetApp Console distribuzione locale
+    url: "../console-local/index.html"
+    summary: NetApp Console local deployment offre ai team una gestione intelligente
+      della flotta in ambienti on-premises da un'unica piattaforma di controllo sicura.
+    tags: all, console-local
+  - title: NetApp Backup and Recovery
+    url: "../data-services-backup-recovery/index.html"
+    summary: Proteggi e ripristina le tue risorse ONTAP.
+    tags: all, data services
+  - title: NetApp Console documentazione API per la distribuzione locale
+    url: "../console-local-automation/index.html"
+    summary: Gestisci e amministra a livello programmatico la tua distribuzione locale
+      della NetApp Console e le risorse di storage utilizzando l'API di distribuzione
+      locale della NetApp Console.
+    tags: all, api
+  - title: NetApp Console note di rilascio per la distribuzione locale
+    url: "../console-local-relnotes/index.html"
+    summary: NetApp Console note di rilascio per la distribuzione locale forniscono
+      informazioni su nuove funzionalità, miglioramenti e problemi risolti nelle versioni
+      più recenti.
+    tags: all
