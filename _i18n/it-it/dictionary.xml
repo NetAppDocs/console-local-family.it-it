@@ -30,4 +30,6 @@
   <block id="c8a24b7035b964928d14fa8f2946396a" category="sidebar">Gestisci e amministra a livello programmatico la tua distribuzione locale della NetApp Console e le risorse di storage utilizzando l'API di distribuzione locale della NetApp Console.</block>
   <block id="c8687cc8b0048d02ed49a88bc671ffa6" category="sidebar">NetApp Console note di rilascio per la distribuzione locale</block>
   <block id="986fa776fdb2bf5c17fa6df68739dcd7" category="sidebar">NetApp Console note di rilascio per la distribuzione locale forniscono informazioni su nuove funzionalità, miglioramenti e problemi risolti nelle versioni più recenti.</block>
+  <block id="19cbafc0246850c97323cac4fb786794" category="sidebar">NetApp Disaster Recovery</block>
+  <block id="503eabfbc1bc21c0b9830eb485cbcb83" category="sidebar">Implementa una soluzione completa di protezione dai disastri per i tuoi carichi di lavoro VMware.</block>
 </blocks>
